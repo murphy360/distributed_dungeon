@@ -1,5 +1,5 @@
 # Dungeon Master Service Dockerfile
-FROM node:18-alpine
+FROM node:26-alpine
 
 # Install system dependencies
 RUN apk add --no-cache \
