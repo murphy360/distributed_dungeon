@@ -1,5 +1,5 @@
 # Monster Service Dockerfile
-FROM node:18-alpine
+FROM node:26-alpine
 
 # Install system dependencies for AI/ML operations
 RUN apk add --no-cache \
