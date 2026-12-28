@@ -1,5 +1,5 @@
 # Communication Service Dockerfile
-FROM node:18-alpine
+FROM node:26-alpine
 
 # Install system dependencies for serial communication
 RUN apk add --no-cache \
